@@ -40,26 +40,22 @@
 - [[G01_REQ_atas_6_conversas_v01|oficinatech-senai/01_Requisitos/atas/G01_REQ_atas_6_conversas_v01.md]]
 - [[G01_REQ_atas_6_conversas_v02.pdf|oficinatech-senai/01_Requisitos/atas/G01_REQ_atas_6_conversas_v02.pdf]]
 
+**Apresentação**: [[G01_SLIDE_rascunho_v02.pdf|oficinatech-senai/99_Entrega/histórico/G01_SLIDE_rascunho_v02.pdf]]
+
 **Referência Git:**
-- Commit: `6c2b8b9 - feat(requisitos): documenta levantamento das atas das conversas`
+- Commit: `48d68d1 - feat(requisitos): documenta levantamento das atas das conversas`
 ---
 ## 13/12/2026 — Requisitos, tabelas, projeto
 
 **Responsáveis:** Pedro Henrique, Ismael Duarte, Diego dos Santos, Gustavo Oliveira
 
 ### Atividades realizadas
-- [ ] Finalização do ata das conversas;
-- [ ] Início da tabela das 36 frases;
-- [ ] Início das lacunas e ambiguidades.
-
-### Decisões tomadas
-- Registrar as decisões.
-
-### Problemas encontrados
-- Registrar problemas, se houver.
+- [x] Finalização do ata das conversas;
+- [x] Início da tabela das 36 frases;
+- [x] Início das lacunas e ambiguidades.
 
 ### Próximos passos
-- [ ] Próxima tarefa.
+- [ ] Finalizar a estrutura da regra de negócios;
 ---
 
 # Registro de decisões importantes
