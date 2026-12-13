@@ -19,7 +19,7 @@
 
 # Histórico de atividades
 
-## 12/12/2026 — Brainstorming
+## 12/12/2026 — feat(requisitos): documenta levantamento das atas das conversas
 
 **Responsáveis:** Pedro Henrique, Ismael Duarte, Diego dos Santos
 
@@ -45,7 +45,7 @@
 **Referência Git:**
 - Commit: `48d68d1 - feat(requisitos): documenta levantamento das atas das conversas`
 ---
-## 13/12/2026 — Requisitos, tabelas, projeto
+## 13/12/2026 — feat(projeto): desenvolve o projeto final
 
 **Responsáveis:** Pedro Henrique, Ismael Duarte, Diego dos Santos, Gustavo Oliveira
 
@@ -56,6 +56,33 @@
 
 ### Próximos passos
 - [ ] Finalizar a estrutura da regra de negócios;
+
+**Arquivos envolvidos:**
+
+**Apresentação**: [[G01_SLIDE_rascunho_v02.pdf|oficinatech-senai/99_Entrega/histórico/G01_SLIDE_rascunho_v02.pdf]]
+
+**Referência Git:**
+- Commit: `50e4cb4 - feat(projeto): desenvolve o projeto final`
+---
+## 13/12/2026 — feat(projeto): desenvolve o projeto final
+
+**Responsáveis:** Pedro Henrique, Ismael Duarte, Diego dos Santos
+
+### Atividades realizadas
+- [x] Organização do slide;
+- [x] Início do desenvolvimento do glossário;
+- [x] Início da regra de negócios;
+
+### Próximos passos
+- [ ] Finalizar a estrutura da regra de negócios;
+- [ ] Iniciar os diagramas.
+
+**Arquivos envolvidos:**
+
+**Apresentação**: [[G01_SLIDE_rascunho_v03.pdf|oficinatech-senai/99_Entrega/histórico/G01_SLIDE_rascunho_v03.pdf]]
+
+**Referência Git:**
+- Commit: `50e4cb4 - feat(projeto): desenvolve o projeto final`
 ---
 
 # Registro de decisões importantes
