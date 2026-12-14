@@ -126,7 +126,31 @@
 **Apresentação**: [[G01_SLIDE_rascunho_v04.pdf|99_Entrega/histórico/G01_SLIDE_rascunho_v04.pdf]]
 
 **Referência Git:**
-- Commit: `... - docs(): modificações no slide e casos de uso`
+- Commit: `b0a0c8b - docs(): modifica o slide e casos de uso`
+
+---
+## 14/12/2026 — feat: desenvolve diagramas e início do UX/UI
+
+**Responsáveis:** Pedro Henrique, Ismael Duarte
+
+### Atividades realizadas
+- [x] Início do desenvolvimento do diagrama de classes;
+- [x] Início do desenvolvimento do projeto UX/UI;
+- [ ] Descrição do diagrama de casos de uso;
+
+### Próximos passos
+
+
+**Arquivos envolvidos:**
+- [[04_UX/fontes/G01_UX_modelo-experiencia-usuario_v01.pdf|04_UX/fontes/G01_UX_modelo-experiencia-usuario_v01.pdf]]
+- [[04_UX/jornada/G01_UX_modelo-experiencia-usuario_v01.pdf|04_UX/jornada/G01_UX_modelo-experiencia-usuario_v01.pdf]]
+- [[G01_PROT_wireframes-navegacao-aplicativo_v01.jpg|09_Prototipo_UI/wireframes/G01_PROT_wireframes-navegacao-aplicativo_v01.jpg]]
+- `09_Prototipo_UI/rascunho`
+
+**Apresentação**: [[G01_SLIDE_rascunho_v04.pdf|99_Entrega/histórico/G01_SLIDE_rascunho_v04.pdf]]
+
+**Referência Git:**
+- Commit: `... - feat: desenvolve diagramas e início do UX/UI`
 ---
 
 # Registro de decisões importantes
