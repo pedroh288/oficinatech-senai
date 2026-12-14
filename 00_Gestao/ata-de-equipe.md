@@ -1,12 +1,12 @@
 # Ata de equipe — OficinaTech Grupo 01
 
-| Item | Descrição |
-|---|---|
-| Projeto | Projeto Integrador OficinaTech — sistema web e aplicativo de gestão da Mecânica Carioca |
-| Curso | Técnico em Desenvolvimento de Sistemas · SENAI · Firjan |
-| Unidade curricular | Modelagem de Sistemas (AV30) |
-| Instrutor | Rodrigo Cruz |
-| Turma | TEC00412026 |
+| Item               | Descrição                                                                               |
+| ------------------ | --------------------------------------------------------------------------------------- |
+| Projeto            | Projeto Integrador OficinaTech — sistema web e aplicativo de gestão da Mecânica Carioca |
+| Curso              | Técnico em Desenvolvimento de Sistemas · SENAI · Firjan                                 |
+| Unidade curricular | Modelagem de Sistemas (AV30)                                                            |
+| Instrutor          | Rodrigo Cruz                                                                            |
+| Turma              | TEC00412026                                                                             |
 
 ## Integrantes
 

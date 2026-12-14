@@ -37,14 +37,15 @@
 - [ ] Finalização do levantamento.
 
 **Arquivos envolvidos:**
-- [[G01_REQ_atas_6_conversas_v01|oficinatech-senai/01_Requisitos/atas/G01_REQ_atas_6_conversas_v01.md]]
-- [[G01_REQ_atas_6_conversas_v02.pdf|oficinatech-senai/01_Requisitos/atas/G01_REQ_atas_6_conversas_v02.pdf]]
+- [[G01_REQ_atas_6_conversas_v01|01_Requisitos/fontes/historico/G01_REQ_atas_6_conversas_v01.md]]
+- [[G01_REQ_atas_6_conversas_v02.pdf|01_Requisitos/fontes/historico/G01_REQ_atas_6_conversas_v01.mdf]]
 
-**Apresentação**: [[G01_SLIDE_rascunho_v02.pdf|oficinatech-senai/99_Entrega/histórico/G01_SLIDE_rascunho_v02.pdf]]
+**Apresentação**: [[G01_SLIDE_rascunho_v02.pdf|99_Entrega/histórico/G01_SLIDE_rascunho_v02.pdf]]
 
 **Referência Git:**
 - Commit: `48d68d1 - feat(requisitos): documenta levantamento das atas das conversas`
 ---
+
 ## 13/12/2026 — feat(projeto): desenvolve o projeto final
 
 **Responsáveis:** Pedro Henrique, Ismael Duarte, Diego dos Santos, Gustavo Oliveira
@@ -59,19 +60,24 @@
 
 **Arquivos envolvidos:**
 
-**Apresentação**: [[G01_SLIDE_rascunho_v02.pdf|oficinatech-senai/99_Entrega/histórico/G01_SLIDE_rascunho_v02.pdf]]
+**Apresentação**: [[G01_SLIDE_rascunho_v02.pdf|99_Entrega/histórico/G01_SLIDE_rascunho_v02.pdf]]
 
 **Referência Git:**
 - Commit: `50e4cb4 - feat(projeto): desenvolve o projeto final`
+
 ---
 ## 13/12/2026 — feat(projeto): desenvolve projeto final, iniciação dos diagramas
 
-**Responsáveis:** Pedro Henrique, Ismael Duarte, Diego dos Santos
+**Responsáveis:** Pedro Henrique, Ismael Duarte, Diego dos Santos, Gustavo Oliveria
 
 ### Atividades realizadas
 - [x] Organização do slide;
 - [x] Início do desenvolvimento do glossário;
 - [x] Início da regra de negócios;
+- [x] Tabela de decisão de descontos;
+- [x] Regras funcionais;
+- [x] Finalização das 36 frases classificadas;
+- [x] Finalização das lacunas e ambiguidades.
 
 ### Próximos passos
 - [ ] Finalizar a estrutura da regra de negócios;
@@ -79,10 +85,11 @@
 
 **Arquivos envolvidos:**
 
-**Apresentação**: [[G01_SLIDE_rascunho_v03.pdf|oficinatech-senai/99_Entrega/histórico/G01_SLIDE_rascunho_v03.pdf]]
+**Apresentação**: [[G01_SLIDE_rascunho_v03.pdf|99_Entrega/histórico/G01_SLIDE_rascunho_v03.pdf]]
 
 **Referência Git:**
 - Commit: `e6c5443 - feat(projeto): desenvolve projeto final, iniciação dos diagramas`
+
 ---
 ## 13/12/2026 — docs: organiza o repositório e os docs
 
@@ -97,7 +104,29 @@
 - `README.md`
 
 **Referência Git:**
-- Commit: `3dc3354 - docs: organiza o repositório e os docs`
+- Commit: `a14804e - docs: organiza o repositório e os docs`
+
+---
+## 13/12/2026 — docs: modifica o slide e casos de uso
+
+**Responsáveis:** Ismael Duarte, Diego dos Santos
+
+### Atividades realizadas
+- [x] Implementação de cores diferentes na maioria das páginas para preservar um ambiente mais intuitivo, sem que prejudique as cores centrais (laranja e azul);
+- [x] Modificações no reajuste de tamanhos, frases e elementos nos designers;
+- [x] Desenvolvimento e finalização do diagrama dos casos de uso;
+- [x] Início do desenvolvimento do diagrama das sequências;
+- [x] Atualização dos log 50e4cb4 (13/12/2026 — feat(projeto): desenvolve o projeto final)
+
+**Arquivos envolvidos:**
+- [[G01_REQ_especificacao-analise-requisitos_v01.pdf|01_Requisitos/fontes/G01_REQ_especificacao-analise-requisitos_v01.pdf]]
+- `03_CasosDeUso/fontes/G01_CU_casos-de-uso_V01.drawio`
+- `06_Sequencia/fontes/G01_SEQ_diagramas-sequencia_V01.drawio`
+
+**Apresentação**: [[G01_SLIDE_rascunho_v04.pdf|99_Entrega/histórico/G01_SLIDE_rascunho_v04.pdf]]
+
+**Referência Git:**
+- Commit: `... - docs(): modificações no slide e casos de uso`
 ---
 
 # Registro de decisões importantes
