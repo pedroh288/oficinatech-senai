@@ -64,7 +64,7 @@
 **Referência Git:**
 - Commit: `50e4cb4 - feat(projeto): desenvolve o projeto final`
 ---
-## 13/12/2026 — feat(projeto): desenvolve o projeto final
+## 13/12/2026 — feat(projeto): desenvolve projeto final, iniciação dos diagramas
 
 **Responsáveis:** Pedro Henrique, Ismael Duarte, Diego dos Santos
 
@@ -82,7 +82,22 @@
 **Apresentação**: [[G01_SLIDE_rascunho_v03.pdf|oficinatech-senai/99_Entrega/histórico/G01_SLIDE_rascunho_v03.pdf]]
 
 **Referência Git:**
-- Commit: `50e4cb4 - feat(projeto): desenvolve o projeto final`
+- Commit: `e6c5443 - feat(projeto): desenvolve projeto final, iniciação dos diagramas`
+---
+## 13/12/2026 — docs: organiza o repositório e os docs
+
+**Responsáveis:** Pedro Henrique
+
+### Atividades realizadas
+- [x] Separação dos documentos do slides em arquivos separados.
+
+**Arquivos envolvidos:** 
+- `01_Requisitos/`;
+- `02_RegrasNegocio/`
+- `README.md`
+
+**Referência Git:**
+- Commit: `3dc3354 - docs: organiza o repositório e os docs`
 ---
 
 # Registro de decisões importantes
