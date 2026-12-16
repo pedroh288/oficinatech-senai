@@ -136,7 +136,7 @@
 ### Atividades realizadas
 - [x] Início do desenvolvimento do diagrama de classes;
 - [x] Início do desenvolvimento do projeto UX/UI;
-- [ ] Descrição do diagrama de casos de uso;
+- [ ] Desenvolvimento da descrição do diagrama de casos de uso;
 
 ### Próximos passos
 
@@ -150,7 +150,34 @@
 **Apresentação**: [[G01_SLIDE_rascunho_v04.pdf|99_Entrega/histórico/G01_SLIDE_rascunho_v04.pdf]]
 
 **Referência Git:**
-- Commit: `... - feat: desenvolve diagramas e início do UX/UI`
+- Commit: `974c6f3 - feat: desenvolve diagramas e início do UX/UI`
+
+---
+## 15/12/2026 — feat: atualiza o trabalho
+
+**Responsáveis:** Pedro Henrique, Ismael Duarte, Diego dos Santos, Gustavo Oliveira
+
+### Atividades realizadas
+- [x] Refaz o diagrama de casos de uso;
+- [x] Finaliza o diagrama de classes;
+- [x] Desenvolve e finaliza as justificativas e o dicionário das classes;
+- [x] Desenvolve e finaliza o programa python do diagrama de classes;
+- [x] Desenvolve e finaliza o diagrama de sequência;
+- [x] Revisa a atualiza os recursos funcionais reescritos;
+- [x] Atualização da organização dos documentos e diagramas;
+- [x] Desenvolvimento e finalização do diagrama de estados
+
+### Próximos passos
+- [ ] Revisar o repositório e os arquivos;
+- [ ] UI/UX;
+- [ ] Documento final;
+- [ ] Pasta: 04, 05, 09, 10, 99;
+- [ ] revisar o doc do uso de ferramentas;
+
+**Apresentação**: [[G01_SLIDE_rascunho_v05.pdf|99_Entrega/histórico/G01_SLIDE_rascunho_v05.pdf]]
+
+**Referência Git:**
+- Commit: `... - feat: atualiza o trabalho`
 ---
 
 # Registro de decisões importantes

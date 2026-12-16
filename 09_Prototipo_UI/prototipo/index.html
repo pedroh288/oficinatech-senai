@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OficinaTech · Protótipo navegável (Grupo 01)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top"><b>OficinaTech · Protótipo navegável</b>
+        <button class="tab" id="tApp" aria-pressed="true" onclick="go('app/inicio')">Aplicativo (cliente)</button>
+        <button class="tab" id="tSite" aria-pressed="false" onclick="go('site/painel')">Site (equipe da oficina)</button>
+        <span class="sp"></span><button class="tab" onclick="resetDemo()">Reiniciar demonstração</button>
+    </div>
+    <div class="jorn"><span>Jornadas:</span>
+        <button onclick="go('app/agendar')">1 · Agendar visita</button>
+        <button onclick="go('app/minhas-os')">2 · Acompanhar a OS</button>
+        <button onclick="go('app/orcamento')">3 · Aprovar orçamento</button>
+        <button onclick="go('app/pagamento')">4 · Pagar</button>
+        <button onclick="go('site/abrir-os')">5 · Abrir OS (site)</button>
+        <span class="small" id="stat"></span>
+    </div>
+    <div class="stage" id="stage"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<script></script>
